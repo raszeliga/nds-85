@@ -53,16 +53,16 @@ def render_ruas_rf():
         return gdf
     
     # Caminhos dos arquivos
-    caminho_ruas = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/ruas_intervalos_velocidade_RF.gpkg"
-    caminho_limite = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/bairros_dissolvido.gpkg"
-    caminho_bairros = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/divisa_bairros_2.gpkg"
+    caminho_ruas = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/gpkg/ruas_intervalos_velocidade_RF.gpkg"
+    caminho_limite = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/gpkg/bairros_dissolvido.gpkg"
+    caminho_bairros = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/gpkg/divisa_bairros_2.gpkg"
     
     # Caminhos dos corredores de transporte
-    caminho_biarticulado = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/eixos_biarticulados_dissolv_v3a.gpkg"
-    caminho_linha_verde = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/Linha_Verde_Dissolv_2.gpkg"
-    caminho_contorno = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/Contorno_dissolv.gpkg"
-    caminho_br277 = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/BR-277.gpkg"
-    caminho_comend = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/comend_franco.gpkg"
+    caminho_biarticulado = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/gpkg/eixos_biarticulados_dissolv_v3a.gpkg"
+    caminho_linha_verde = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/gpkg/Linha_Verde_Dissolv_2.gpkg"
+    caminho_contorno = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/gpkg/Contorno_dissolv.gpkg"
+    caminho_br277 = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/gpkg/BR-277.gpkg"
+    caminho_comend = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/gpkg/comend_franco.gpkg"
     
     try:
         gdf_ruas = carregar_camada(caminho_ruas)
@@ -309,7 +309,7 @@ def render_ruas_rf():
     # ======================== COLUNA DA ESQUERDA: MAPA + LEGENDA ========================
     with col_mapa:
         st.subheader("Street Distribution")
-        st.pydeck_chart(deck, use_container_width=True)
+        st.pydeck_chart(deck, width='stretch')
     
         # Geração dos blocos de legenda para as classes de Jenks
         blocos_html = []
@@ -389,18 +389,18 @@ def render_ruas_rf():
             - **Linear Systems:** Main roads and public transport layers can be activated via the side menu to provide context for urban corridors
             - **Data:** IPPUC / Municipal open data (2023–2026), OpenStreetMap (2026) and NDS-BR data
             """)
-        
-            # Logos institucionalmente alinhadas lado a lado
-        st.write("") # Pequeno espaçamento vertical
-        # criando uma 5ª coluna vazia à direita para empurrá-las
-        # As 4 primeiras colunas têm largura justa para as logos; a 5ª absorve o espaço restante à direita
-        col1, col2, col3, col4, _ = st.columns([1, 1, 1, 1, 2], vertical_alignment="center")
 
-        with col1:
-            st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%201%20ufpr%20300.jpg?raw=true", width=120)
-        with col2:
-            st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%202%20ppgcg%20300.jpg?raw=true", use_container_width=True)
-        with col3:
-            st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%203%20onsv%20450.jpg?raw=true", use_container_width=True)
-        with col4:
-            st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%204.1%20lastig%20300.jpg?raw=true", width=150)
+    # Logos institucionalmente alinhadas lado a lado
+    st.write("") # Pequeno espaçamento vertical
+    # criando uma 5ª coluna vazia à direita para empurrá-las
+    # As 4 primeiras colunas têm largura justa para as logos; a 5ª absorve o espaço restante à direita
+    col1, col2, col3, col4, _ = st.columns([1, 1, 1, 1, 2], vertical_alignment="center")
+
+    with col1:
+        st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%201%20ufpr%20300.jpg?raw=true", width=120)
+    with col2:
+        st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%202%20ppgcg%20300.jpg?raw=true", use_container_width=True)
+    with col3:
+        st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%203%20onsv%20450.jpg?raw=true", use_container_width=True)
+    with col4:
+        st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%204.1%20lastig%20300.jpg?raw=true", width=150)
