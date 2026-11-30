@@ -612,7 +612,7 @@ def render_modelos_sincronizados():
         serie_limpa = dados_coluna.dropna()
 
         fig = gerar_grafico_distribuicao(serie_limpa, coluna_nome)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width='stretch')
 
         m1, m2, m3 = st.columns(3)
         m1.metric("Mean", f"{serie_limpa.mean():.2f}")
@@ -658,6 +658,21 @@ def render_modelos_sincronizados():
         - The construction of this Dashboard is part of Authors (2026)
         - Machine Learning Models applied as seen in Authors (2026)
         """)
+
+    # Logos institucionalmente alinhadas lado a lado
+    st.write("") # Pequeno espaçamento vertical
+    # criando uma 5ª coluna vazia à direita para empurrá-las
+    # As 4 primeiras colunas têm largura justa para as logos; a 5ª absorve o espaço restante à direita
+    col1, col2, col3, col4, _ = st.columns([1, 1, 1, 1, 2], vertical_alignment="center")
+
+    with col1:
+        st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%201%20ufpr%20300.jpg?raw=true", width=150)
+    with col2:
+        st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%202%20ppgcg%20300.jpg?raw=true", use_container_width=True)
+    with col3:
+        st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%203%20onsv%20450.jpg?raw=true", use_container_width=True)
+    with col4:
+        st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%204.1%20lastig%20300.jpg?raw=true", width=150)
 
 if __name__ == "__main__":
     render_modelos_sincronizados()
