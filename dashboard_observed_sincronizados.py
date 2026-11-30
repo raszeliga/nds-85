@@ -482,7 +482,7 @@ def render_observed_sincronizados():
     col1, col2, col3, col4, _ = st.columns([1, 1, 1, 1, 2], vertical_alignment="center")
 
     with col1:
-        st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%201%20ufpr%20300.jpg?raw=true", width=150)
+        st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%201%20ufpr%20300.jpg?raw=true", width=120)
     with col2:
         st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%202%20ppgcg%20300.jpg?raw=true", use_container_width=True)
     with col3:
