@@ -74,7 +74,7 @@ def render_modelos_sincronizados():
 
     st.sidebar.markdown("---")
     st.sidebar.header("Polygon for Inferred Data")
-    mostrar_inf = st.sidebar.checkbox("Inferred Data", value=False)
+    mostrar_inf = st.sidebar.checkbox("Inferred Data (light gray)", value=False)
 
     st.sidebar.markdown("---")
     st.sidebar.header("Layer Styling")
