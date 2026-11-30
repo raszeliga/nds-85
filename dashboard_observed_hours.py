@@ -478,13 +478,11 @@ def render_observed_hours():
         - **Linear Systems:** Main roads and public transport layers can be activated via the side menu to provide context for urban corridors.
         - **Data:** IPPUC / Municipal open data (2023–2026) and OpenStreetMap Data.
         - Speeds for the morning, afternoon, evening, and early morning periods refer to field collected data.
-        - The construcution of this Dashboard is part of Authors (2026)
-        - Machine Learning Models applied as seen in Authors (2026)
         """)
 
     # Imagem única com todas as logos alinhadas à esquerda
     st.write("")  # Espaçamento vertical discreto
-    st.image("https://github.com/raszeliga/nds-85/blob/main/logos/logos-juntas-2.jpg?raw=true", width=550)
+    st.image("https://github.com/raszeliga/nds-85/blob/main/logos/logos-juntas-2.jpg?raw=true", width=650)
 
 if __name__ == "__main__":
     render_observed_hours()
