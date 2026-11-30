@@ -389,3 +389,18 @@ def render_ruas_rf():
             - **Linear Systems:** Main roads and public transport layers can be activated via the side menu to provide context for urban corridors
             - **Data:** IPPUC / Municipal open data (2023–2026), OpenStreetMap (2026) and NDS-BR data
             """)
+        
+            # Logos institucionalmente alinhadas lado a lado
+        st.write("") # Pequeno espaçamento vertical
+        # criando uma 5ª coluna vazia à direita para empurrá-las
+        # As 4 primeiras colunas têm largura justa para as logos; a 5ª absorve o espaço restante à direita
+        col1, col2, col3, col4, _ = st.columns([1, 1, 1, 1, 2], vertical_alignment="center")
+
+        with col1:
+            st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%201%20ufpr%20300.jpg?raw=true", width=150)
+        with col2:
+            st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%202%20ppgcg%20300.jpg?raw=true", use_container_width=True)
+        with col3:
+            st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%203%20onsv%20450.jpg?raw=true", use_container_width=True)
+        with col4:
+            st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%204.1%20lastig%20300.jpg?raw=true", width=150)
