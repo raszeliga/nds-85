@@ -487,4 +487,8 @@ def render_fatores():
             - **POI:** Includes eating, shopping and entertainment activities
             - **Data:** IPPUC / Municipal open data (2023–2026) and OpenStreetMap Data
             """)
+            
+    # Imagem única com todas as logos alinhadas à esquerda
+    st.write("")  # Espaçamento vertical discreto
+    st.image("https://github.com/raszeliga/nds-85/blob/main/logos/logos-juntas-2.jpg?raw=true", width=650)
 
