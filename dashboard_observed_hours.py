@@ -412,7 +412,7 @@ def render_observed_hours():
                 "◀", 
                 on_click=retroceder_hora, 
                 disabled=(idx_atual == 0),
-                use_container_width=True,
+                width='stretch',
                 help="Hora anterior",
                 key="btn_prev"
             )
@@ -430,14 +430,14 @@ def render_observed_hours():
                 "▶", 
                 on_click=avancar_hora, 
                 disabled=(idx_atual == len(colunas_disponiveis) - 1),
-                use_container_width=True,
+                width='stretch',
                 help="Próxima hora",
                 key="btn_next"
             )
 
         # 4. Renderização do mapa e legenda
         deck, leg = gerar_deck_e_legenda(coluna_selecionada, sufixo_id="main")
-        st.pydeck_chart(deck, use_container_width=True, height=580)
+        st.pydeck_chart(deck, width='stretch', height=580)
         components.html(leg, height=90)
 
     with col_stats:
@@ -448,7 +448,7 @@ def render_observed_hours():
         
     # Gráfico Boxplot + Histograma
         fig = gerar_grafico_distribuicao(serie_limpa, coluna_selecionada)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width='stretch')
 
         st.markdown("##### Descriptive Metrics")
 
@@ -481,6 +481,21 @@ def render_observed_hours():
         - The construcution of this Dashboard is part of Authors (2026)
         - Machine Learning Models applied as seen in Authors (2026)
         """)
+
+    # Logos institucionalmente alinhadas lado a lado
+    st.write("") # Pequeno espaçamento vertical
+    # criando uma 5ª coluna vazia à direita para empurrá-las
+    # As 4 primeiras colunas têm largura justa para as logos; a 5ª absorve o espaço restante à direita
+    col1, col2, col3, col4, _ = st.columns([1, 1, 1, 1, 2], vertical_alignment="center")
+
+    with col1:
+        st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%201%20ufpr%20300.jpg?raw=true", width=150)
+    with col2:
+        st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%202%20ppgcg%20300.jpg?raw=true", use_container_width=True)
+    with col3:
+        st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%203%20onsv%20450.jpg?raw=true", use_container_width=True)
+    with col4:
+        st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%204.1%20lastig%20300.jpg?raw=true", width=150)
 
 if __name__ == "__main__":
     render_observed_hours()
