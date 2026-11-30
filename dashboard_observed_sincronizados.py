@@ -436,7 +436,7 @@ def render_observed_sincronizados():
         dados = gdf_hex[coluna_nome]
         limpos = dados.dropna()
 
-        st.plotly_chart(gerar_grafico_distribuicao(limpos, coluna_nome), use_container_width=True)
+        st.plotly_chart(gerar_grafico_distribuicao(limpos, coluna_nome), width='stretch')
 
         m1, m2, m3 = st.columns(3)
         m1.metric("Mean", f"{limpos.mean():.2f}")
@@ -474,6 +474,21 @@ def render_observed_sincronizados():
         - The construcution of this Dashboard is part of Authors (2026)
         - Machine Learning Models applied as seen in Authors (2026)
         """)
+
+    # Logos institucionalmente alinhadas lado a lado
+    st.write("") # Pequeno espaçamento vertical
+    # criando uma 5ª coluna vazia à direita para empurrá-las
+    # As 4 primeiras colunas têm largura justa para as logos; a 5ª absorve o espaço restante à direita
+    col1, col2, col3, col4, _ = st.columns([1, 1, 1, 1, 2], vertical_alignment="center")
+
+    with col1:
+        st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%201%20ufpr%20300.jpg?raw=true", width=150)
+    with col2:
+        st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%202%20ppgcg%20300.jpg?raw=true", use_container_width=True)
+    with col3:
+        st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%203%20onsv%20450.jpg?raw=true", use_container_width=True)
+    with col4:
+        st.image("https://github.com/raszeliga/nds-85/blob/main/logos/Logo%204.1%20lastig%20300.jpg?raw=true", width=150)
 
     if __name__ == "__main__":
         render_observed_sincronizados()
