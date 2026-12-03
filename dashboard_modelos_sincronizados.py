@@ -413,7 +413,7 @@ def render_modelos_sincronizados():
                     weight: 3.0,
                     fill: true,
                     fillColor: '#404040',
-                    fillOpacity: 0.20,
+                    fillOpacity: 0.40,
                     interactive: false
                 }};
 
