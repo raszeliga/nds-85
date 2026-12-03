@@ -55,7 +55,7 @@ def carregar_camada(caminho_gpkg):
 def render_observed_hours():
     st.title("NDS Speed Viewer")
     st.subheader("Interactive Hourly Speed Analysis")
-    st.caption("V85 represents the 85th percentile speed for each time period (only speeds above 5 km/h).")
+    st.caption("V85 represents the 85th percentile speed (only considered speeds that exceed 5 km/h).")
 
     # Caminhos dos arquivos
     caminho_hex = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/gpkg/grade_h9_nds_horarios_v3.gpkg"
@@ -472,7 +472,7 @@ def render_observed_hours():
     st.markdown("---")
     with st.expander("About the Database and Machine Learning Models applied"):
         st.markdown("""
-        - **V85:** represents the 85th percentile speed for each time period (only considered speeds that exceed 5 km/h).
+        - **V85:** represents the 85th percentile speed (only considered speeds that exceed 5 km/h).
         - **Spatial Resolution:** Hexagonal grid H3 Resolution 9 (the hexagons are approximately 200m on each side).
         - **Scope:** Municipality of Curitiba / Urban Limits.
         - **Linear Systems:** Main roads and public transport layers can be activated via the side menu to provide context for urban corridors.
