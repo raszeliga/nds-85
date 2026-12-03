@@ -88,11 +88,11 @@ def render_modelos_sincronizados():
 
     st.sidebar.markdown("---")
     st.sidebar.header("Transportation Corridors")
-    mostrar_biarticulado = st.sidebar.checkbox(r"$\textcolor{#D00000}{\text{━━━}}$ Structuring Axes", value=False)
+    mostrar_biarticulado = st.sidebar.checkbox(r"$\textcolor{#0a0a0a}{\text{━━━}}$ Structuring Axes", value=False)
     mostrar_linha_verde = st.sidebar.checkbox(r"$\textcolor{#009E60}{\text{━━━}}$ Linha Verde Road", value=False)
     mostrar_contorno = st.sidebar.checkbox(r"$\textcolor{#e9ed13}{\text{━━━}}$ Ringroad", value=False)
     mostrar_277 = st.sidebar.checkbox(r"$\textcolor{#5E17EB}{\text{━━━}}$ BR-277 Roadway", value=False)
-    mostrar_comend = st.sidebar.checkbox(r"$\textcolor{#1C1C1E}{\text{━━━}}$ Comendador Franco Avenue", value=False)
+    mostrar_comend = st.sidebar.checkbox(r"$\textcolor{#8c8888}{\text{━━━}}$ Comendador Franco Avenue", value=False)
 
     st.sidebar.markdown("---")
     st.sidebar.header("Administrative Divisions")
@@ -355,11 +355,12 @@ def render_modelos_sincronizados():
                 L.geoJSON(jsonData, {{ style: style }}).addTo(mapR);
             }}
 
-            addCorridor({json_biart}, '#D00000', 4.0);
+            addCorridor({json_biart}, '#0a0a0a', 3.0);
             addCorridor({json_lv}, '#009E60', 2.5);
             addCorridor({json_cont}, '#e9ed13', 3.0);
             addCorridor({json_277}, '#5E17EB', 2.0);
-            addCorridor({json_comend}, '#1C1C1E', 2.0);
+            addCorridor({json_comend}, '#8c8888', 2.0);
+            
             // Camada de Bairros (Bordas e Rótulos Dinâmicos por Zoom)
             const bairrosData = {json_bairros};
             if (bairrosData) {{
