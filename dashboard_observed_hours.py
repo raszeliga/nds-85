@@ -274,7 +274,7 @@ def render_observed_hours():
         ">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
                 <span style="font-size: 12px; font-weight: 700; color: #1c1c1e;">
-                    Scale (km/h): {coluna_nome}
+                    Speed-related risk (km/h): {coluna_nome}
                 </span>
                 <span style="font-size: 11px; color: #666;">
                     Fixed (5 Classes)
