@@ -337,7 +337,7 @@ def render_observed_sincronizados():
                 L.geoJSON(jsonData, {{ style: style }}).addTo(mapR);
             }}
 
-            addCorridor({json_biart}, '#D00000', 2.5);
+            addCorridor({json_biart}, '#D00000', 4.0);
             addCorridor({json_lv}, '#009E60', 2.5);
             addCorridor({json_cont}, '#e9ed13', 3.5);
             addCorridor({json_277}, '#5E17EB', 2.0);
@@ -409,7 +409,7 @@ def render_observed_sincronizados():
         return f"""
         <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; padding: 10px 14px; background: #fbfbfb; border-radius: 8px; border: 1px solid #d0d0d0; box-shadow: 0 1px 2px rgba(0,0,0,0.05); margin-bottom: 12px;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
-                <span style="font-size: 12px; font-weight: 700; color: #1c1c1e;">Scale (km/h): {coluna_nome}</span>
+                <span style="font-size: 12px; font-weight: 700; color: #1c1c1e;">Speed-related risk (km/h): {coluna_nome}</span>
                 <span style="font-size: 11px; color: #666;">Fixed (5 Classes)</span>
             </div>
             <div style="display: flex; gap: 8px; width: 100%;">{blocos}</div>
