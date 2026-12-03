@@ -44,7 +44,7 @@ def render_modelos_sincronizados():
     caminho_contorno = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/gpkg/Contorno_dissolv.gpkg"
     caminho_br277 = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/gpkg/BR-277.gpkg"
     caminho_comend = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/gpkg/comend_franco.gpkg"
-    caminho_dissolv = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/gpkg/gdf_dissolv_inf.gpkg"
+    caminho_dissolv = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/gpkg/gdf_dissolv_inf.gpkg" #dados inferidos dissolvido
 
     try:
         gdf_hex = carregar_camada(caminho_hex)
