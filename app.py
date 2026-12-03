@@ -24,23 +24,23 @@ st.set_page_config(layout="wide", page_title="Urban Spatial Analysis")
 # Seletor no topo da sidebar
 menu_modulo = st.sidebar.selectbox(
     "Select the Analysis Module:",
-    ["Observed Speeds - Hours (Hexagons)",
-     "Observed Speeds Comparison (Hexagons)",
-     "Contributing Factors (Hexagons)",
-     "Predictive Models Comparison (Hexagons)",
-     "Predictive Model: Random Forest (Street)"
+    ["Observed Speeds (Hours)",
+     "Observed Speeds (Comparison)",
+     "Contributing Factors",
+     "Predictive Models (Comparison)",
+     "Predictive Model - Streets (Random Forest)"
      ],
 )
 
 st.sidebar.markdown("---")
 
-if menu_modulo == "Contributing Factors (Hexagons)":
-  render_fatores()
-elif menu_modulo == "Observed Speeds Comparison (Hexagons)":
-  render_observed_sincronizados()
-elif menu_modulo == "Observed Speeds - Hours (Hexagons)":
+if menu_modulo == "Observed Speeds (Hours)":
   render_observed_hours()
-elif menu_modulo == "Predictive Models Comparison (Hexagons)":
+elif menu_modulo == "Observed Speeds (Comparison)":
+  render_observed_sincronizados()
+elif menu_modulo == "Contributing Factors":
+  render_fatores()
+elif menu_modulo == "Predictive Models (Comparison)":
   render_modelos_sincronizados()
-elif menu_modulo == "Predictive Model: Random Forest (Street)":
+elif menu_modulo == "Predictive Model - Streets (Random Forest)":
   render_ruas_rf()
