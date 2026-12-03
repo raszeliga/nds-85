@@ -342,7 +342,7 @@ def render_ruas_rf():
         components.html(f"""
             <div style="font-family: sans-serif; padding: 10px 12px; background: rgba(248, 248, 248, 0.95); border-radius: 6px; border: 1px solid #dcdcdc;">
                 <div style="display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 13px; font-weight: 600; color: #222;">
-                    <span>Scale{unidade_txt}: {VARIAVEL_LABEL}</span>
+                    <span>Speed-related risk{unidade_txt}: {VARIAVEL_LABEL}</span>
                     <span style="font-weight: normal; color: #666; font-size: 11px;">Jenks ({len(bins)-1} Classes) | Max: {vmax:.1f}</span>
                 </div>
                 <div style="display: flex; width: 100%;">{"".join(blocos_html)}</div>
