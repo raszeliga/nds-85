@@ -355,7 +355,7 @@ def render_modelos_sincronizados():
                 L.geoJSON(jsonData, {{ style: style }}).addTo(mapR);
             }}
 
-            addCorridor({json_biart}, '#D00000', 2.5);
+            addCorridor({json_biart}, '#D00000', 4.0);
             addCorridor({json_lv}, '#009E60', 2.5);
             addCorridor({json_cont}, '#e9ed13', 3.0);
             addCorridor({json_277}, '#5E17EB', 2.0);
