@@ -513,7 +513,7 @@ def render_modelos_sincronizados():
         ">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
                 <span style="font-size: 12px; font-weight: 700; color: #1c1c1e;">
-                    Scale (km/h): {coluna_nome}
+                    Speed-related risk (km/h): {coluna_nome}
                 </span>
                 <span style="font-size: 11px; color: #666;">
                     Fixed (5 Classes)
@@ -656,7 +656,7 @@ def render_modelos_sincronizados():
         - **Data:** IPPUC / Municipal open data (2023–2026) and OpenStreetMap Data.
         """)
 
-	# Imagem única com todas as logos alinhadas à esquerda
+    # Imagem única com todas as logos alinhadas à esquerda
     st.write("")  # Espaçamento vertical discreto
     st.image("https://github.com/raszeliga/nds-85/blob/main/logos/logos-juntas-2.jpg?raw=true", width=650)
 
